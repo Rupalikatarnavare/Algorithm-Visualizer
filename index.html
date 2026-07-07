@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Algorithm Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <h1>Algorithm Visualizer</h1>
+</header>
+
+<div class="container">
+
+  <!-- LEFT MENU -->
+  <aside class="sidebar">
+    <h3>Sorting</h3>
+    <ul>
+      <li onclick="setAlgo('bubble')">Bubble Sort</li>
+      <li onclick="setAlgo('selection')">Selection Sort</li>
+      <li onclick="setAlgo('insertion')">Insertion Sort</li>
+      <li onclick="setAlgo('merge')">Merge Sort</li>
+      <li onclick="setAlgo('quick')">Quick Sort</li>
+    </ul>
+
+    <h3>Searching</h3>
+    <ul>
+      <li onclick="setAlgo('linear')">Linear Search</li>
+      <li onclick="setAlgo('binary')">Binary Search</li>
+    </ul>
+  </aside>
+
+  <!-- CENTER PANEL -->
+  <main class="visual-panel">
+
+    <!-- ChartTracker -->
+    <section class="tracker chart">
+      <div class="tracker-title">ChartTracker</div>
+      <div id="bars"></div>
+    </section>
+
+    <!-- Array1DTracker -->
+    <section class="tracker array">
+      <div class="tracker-title">Array1DTracker</div>
+      <div id="array"></div>
+    </section>
+
+    <!-- LogTracker -->
+    <section class="tracker log">
+      <div class="tracker-title">LogTracker</div>
+      <pre id="log"></pre>
+    </section>
+
+  </main>
+
+  <!-- RIGHT PANEL -->
+  <aside class="code-panel">
+    <div class="controls">
+      <button id="run">▶ Run</button>
+      <button id="prev">⏮</button>
+      <button id="next">⏭</button>
+      <label>
+        Speed
+        <input type="range" id="speed" min="50" max="1000" value="300">
+      </label>
+    </div>
+
+    <pre id="code"></pre>
+  </aside>
+
+</div>
+
+<script src="array.js"></script>
+</body>
+</html>
